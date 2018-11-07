@@ -2,7 +2,8 @@ Se requiere disminuir la cantidad de vehículos en el campus universitario como 
 Esta aplicación debe permitir que los estudiantes que cuentan con vehículo para llegar a la universidad indiquen con cuantos espacios disponibles cuentan y que los alumnos que requieren transporte registren su requerimiento.
 
 Primero se debe elaborar un prototipo compuesto por los siguientes elementos y sus respectivas características:
-  ➔ StudentApp: Aplicación mobile para uso de los estudiantes sin vehículo.
+
+###  ➔ StudentApp: Aplicación mobile para uso de los estudiantes sin vehículo.
 * Registrarse en el sistema
 * Habilitar opción de carpooling
 * Mostrar el desplazamiento del conductor asignado
@@ -11,7 +12,7 @@ Primero se debe elaborar un prototipo compuesto por los siguientes elementos y s
 * Visualizar relaciones de amistad con choferes
 
 
-  ➔ DriverApp: Aplicación mobile que usan los estudiantes que tienen vehículos.
+###  ➔ DriverApp: Aplicación mobile que usan los estudiantes que tienen vehículos.
 * Registrarse en el sistema
 * Agregar amigos
 * Mostrar la ruta del viaje para el conductor
@@ -23,7 +24,7 @@ Primero se debe elaborar un prototipo compuesto por los siguientes elementos y s
 * Visualizar relaciones de amistad con estudiantes
 
 
-  ➔ CarpoolingServer (REST API): Encargado de gestionar toda la lógica del sistema.
+###  ➔ CarpoolingServer (REST API): Encargado de gestionar toda la lógica del sistema.
 * Gestionar el mapa del prototipo
 * Gestionar los usuarios
 * Gestionar rutas
