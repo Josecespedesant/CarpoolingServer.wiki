@@ -1,5 +1,8 @@
-##  ➔ Lista de features e historias de usuario identificados de la especificación
-       * Ver Issues
+#        (ver Issues)
+## * ➔ Lista de features e historias de usuario identificados de la especificación
+## * ➔ Descomposición de cada user story en tareas.
+## * ➔ Asignación de tareas a cada miembro del equipo.
+
 ## ➔ Distribución de historias de usuario por criticalidad
 
 ![](https://i.imgur.com/GiiEx0W.png)
@@ -56,5 +59,6 @@ Yo como pasajero quiero poder ver mi calificación promedio para saber cómo me 
 Yo como conductor quiero poder visualizar mis amigos y su puntuación promedio para saber como les han calificado el resto de conductores 
 
 Yo como conductor quiero poder ver que, si hay cierres de vías, mostrar en tiempo real el cálculo de las nuevas rutas en mi aplicación para calles donde no hay vía 
+
 
 
