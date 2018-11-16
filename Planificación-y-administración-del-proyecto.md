@@ -2,11 +2,13 @@
 ## * ➔ Lista de features e historias de usuario identificados de la especificación
 ## * ➔ Descomposición de cada user story en tareas.
 ## * ➔ Asignación de tareas a cada miembro del equipo.
-
+.
+.
 ## ➔ Distribución de historias de usuario por criticalidad
 
 ![](https://i.imgur.com/GiiEx0W.png)
-
+.
+.
 ## ➔ Plan de iteraciones que agrupen cada bloque de historias de usuario de forma que se vea un desarrollo incrementa
 
 ### Primera Iteración
