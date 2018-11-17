@@ -1,1 +1,1 @@
-.
+![](https://lh3.googleusercontent.com/-fZLYBBUMarg/W--P59BcnnI/AAAAAAAAAak/cFVA4eOcU0Qb4lJYTnlIxzsQQjk6BBJfACJoC/w530-h294-n-rw/Componentes.png)
