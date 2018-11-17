@@ -23,7 +23,7 @@ Yo como conductor quiero mostrar el total de asientos en el vehículo para delim
 
 Yo como pasajero quiero que la aplicación determine cuales conductores estarán en la ruta a la universidad 
 
-Yo como como conductor quiero que se muestre la ruta de viaje y en tiempo real el desplazamiento del vehículo en el mapa para llegar al recinto 
+Yo como conductor quiero que se muestre la ruta de viaje y en tiempo real el desplazamiento del vehículo en el mapa para llegar al recinto 
 
 Yo como conductor quiero que la aplicación calcule el tiempo estimado para llegar a la universidad y conocer mi hora de llegada 
 
