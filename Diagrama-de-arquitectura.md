@@ -1,1 +1,1 @@
-.
+![](https://lh3.googleusercontent.com/-A1uSIy1Bp2E/W-_DRMOw77I/AAAAAAAAAdo/gHeOll1Qg7kPtsQXqliMR1kfzNXmv0zegCJoC/w530-h396-n-rw/Arquitectura.png)
