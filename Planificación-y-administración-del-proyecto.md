@@ -33,7 +33,7 @@ Yo como conductor quiero que la aplicación calcule el tiempo estimado para lleg
 
 Yo como conductor quiero poder registrarme en el sistema con mi perfil de LinkedIn para poder crear un perfil 
 
-Yo como pasajero quiero poder registrarme en el sistema con mi perfil de Facebook para registrarme 
+Yo como pasajero quiero poder registrarme en el sistema con mi perfil de Facebook 
 
 Yo como conductor quiero poder ver al menos 30 posibles destinos donde uno de ellos sea el recinto de la sede central de la universidad para poder tener un fácil acceso a mis rutas
 
