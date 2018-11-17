@@ -1,0 +1,2 @@
+* Conflictos al hacer push y/o pull a github
+* Problemas de compatibilidad entre diferentes dispositivos móviles (de la computadora en que se crea el proyecto y otra en la que se desea colaborar al proyecto y al instalar la aplicación en algunos celulares en los que se supone que si se puede ejecutar correctamente
