@@ -8,3 +8,6 @@ En "build.grandle"; en dependencias se usa el codigo  "implementation 'me.dm7.ba
 Se crea un objeto de tipo ZXingScannerView, en activity_Registration.xml se crea un textView en el que se mostrará el carnet escaneado 
 
 ## Uso de mapas
+Se requiere usar Google maps Android API, Google maps Geocoding API, Google maps Geolocation API, Google Places API for Android.
+Para ubicar los lugares que se quieren mostrar en el mapa se necesita su latitud y longitud.
+En el Activity que implementa la interface OnMapReadyCallback se crea un objeto de tipo GoogleMap que será el parametro para el método que se debe sobreescribir llamado onMapReady(), es en este método se crea un objeto de tipo LatLng el cual recibe en su constructor como parametros la latitud y la longitud del lugar. En este mismo método onMapReady() al objeto de tipo GoogleMap se le aplican los métodos addMarker() y moveCamara() para personalizar el lugar visto en el mapa de la aplicación
