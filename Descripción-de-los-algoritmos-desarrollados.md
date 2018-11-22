@@ -1,3 +1,8 @@
+Dijikstra
+en el grafo para encontrar la ruta mas corta
+
+
+
 ## Registro en redes sociales 
 Se configura el sdk de facebook
 Se implementa el componente login button en activity_Registration.xml y luego se referencia a RegistrationActivity.java
