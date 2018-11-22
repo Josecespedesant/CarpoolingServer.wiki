@@ -9,11 +9,11 @@ Yo como conductor quiero poder registrarme en el sistema con mi perfil de Linked
 
 Yo como pasajero quiero poder ver el top 5 de los conductores con mas viajes realizados 
 
-![](https://plus.google.com/u/0/photos/photo/104835838081355411107/6626484767416049746)
+![](https://lh3.googleusercontent.com/-QgUiMBAv3H0/W_YAyY9e4FI/AAAAAAAAAeo/TqGKezbUylQ7sNTitwn_1iZVTqPUwEnZQCJoC/w530-h216-n-rw/secuencia%2B3.png)
 
 Yo como conductor quiero poder ver cuáles destinos tienen vías de comunicación entre ellos y las distancias entre ellos para saber cuál es la mejor ruta según mis necesidades.
 
-https://plus.google.com/u/0/photos/photo/104835838081355411107/6626488924244149762?authkey=CJjjwKbYxbeosQE
+![](https://lh3.googleusercontent.com/-ChlduYROm6k/W_YEkWWiBgI/AAAAAAAAAfY/PeTbwBYh9-AbOfGvrMhUdkElZPxXhBaTgCJoC/w530-h177-n-rw/secuencia%2B4.png)
 
 
 
