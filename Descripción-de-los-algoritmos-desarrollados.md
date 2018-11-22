@@ -1,5 +1,5 @@
-Dijikstra
-en el grafo para encontrar la ruta mas corta
+# Dijikstra
+El uso que se le da a este algoritmo es determinar la ruta más corta, desde el nodo origen, hasta cualquier nodo del recorrido entre la posición inicial del conductor y la sede central del TEC
 
 
 
